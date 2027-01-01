@@ -1,0 +1,11 @@
+{
+  "name": "shelbywebco-2-newspaper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Shelby Web Co. — newspaper-style homepage (static site, no dependencies)",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "node server.mjs",
+    "start": "node server.mjs"
+  }
+}
