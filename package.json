@@ -2,10 +2,14 @@
   "name": "shelbywebco-2-newspaper",
   "version": "1.0.0",
   "private": true,
-  "description": "Shelby Web Co. — newspaper-style homepage (static site, no dependencies)",
+  "type": "module",
+  "description": "Shelby Web Co. — newspaper-style homepage (Astro)",
   "scripts": {
-    "build": "node build.mjs",
-    "preview": "node server.mjs",
-    "start": "node server.mjs"
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "^5.13.0"
   }
 }

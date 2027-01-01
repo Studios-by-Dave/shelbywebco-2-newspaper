@@ -1,0 +1,122 @@
+---
+import "../styles/global.css";
+const { title = "Website Rescue & Web Design in Shelby, NC | Shelby Web Co.", description = "Website rescue, SEO and custom digital tools for local businesses in Shelby & Cleveland County. Full website builds from $597, ongoing SEO from $297/mo. Get a free SEO audit." } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content="{description}">
+<meta property="og:title" content="Shelby Web Co. — Website Rescue, SEO & Web Design in Shelby, NC">
+<meta property="og:description" content="We fix the site you have, or build one when a fresh start makes sense. Builds from $597. Free SEO audit for local businesses.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://shelbywebco.com/">
+<meta property="og:image" content="/assets/img/Sweb_hero1.j7s5LNTd_1TS73u.webp">
+<link rel="icon" href="/assets/img/SWeblogo1.7ugHDSHz_Z112dWQ.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;0,900;1,500;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<div class="ticker" aria-label="Current offers">
+  <div class="wrap">
+    <span>✦ <b>Free Logo Design</b> with any Growth Plan</span>
+    <span>✦ <b>Free SEO Audit</b> for local businesses</span>
+    <span>✦ <b>90-Day SEO Guarantee</b> — we keep working free until it hits</span>
+    <span class="sp"></span>
+    <a href="tel:+17044738188">(704) 473-8188</a>
+    <a href="mailto:dave@shelbywebco.com">dave@shelbywebco.com</a>
+  </div>
+</div>
+
+<header class="masthead wrap">
+  <div class="mast-meta">
+    <span id="today">Shelby, North Carolina</span>
+    <span class="hide-s">Formerly Studios by Dave · Est. Shelby, NC</span>
+    <span><a class="phone" href="tel:+17044738188">Call or text (704) 473-8188</a> · <span class="hide-s">24/7</span></span>
+  </div>
+  <p class="wordmark">The Shelby <em>Web Co.</em></p>
+  <p class="tagline">Website Rescue · SEO · Custom Digital Tools</p>
+</header>
+
+<div class="navbar">
+  <div class="wrap nav-inner">
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">Menu ☰</button>
+    <nav id="mainNav" aria-label="Sections">
+      <a href="#front">Front Page</a>
+      <a href="#warning">Warning Signs</a>
+      <a href="https://shelbywebco.com/services/">Services</a>
+      <a href="#how">How We Work</a>
+      <a href="https://shelbywebco.com/pricing/">Pricing</a>
+      <a href="#industries">Industries</a>
+      <a href="https://shelbywebco.com/about/">About</a>
+      <a href="https://shelbywebco.com/blog/">Blog</a>
+      <a href="https://shelbywebco.com/contact/">Contact</a>
+    </nav>
+    <a class="cta red" href="https://shelbywebco.com/promotions/free-seo-audit/">Free SEO Audit</a>
+  </div>
+</div>
+<slot />
+<footer>
+  <div class="foot-cta wrap">
+    <p class="kicker" style="color:#67e8f9">Ready to Get Started?</p>
+    <h2>Website not working? We rescue it.</h2>
+    <p>Get your business found, trusted, and hired. Your success is our success — no exclusivity, just great results.</p>
+    <a class="btn" href="https://shelbywebco.com/promotions/free-seo-audit/">Get My Free SEO Audit</a>
+  </div>
+  <div class="wrap foot-cols">
+    <div>
+      <p class="foot-brand">The Shelby Web Co.</p>
+      <p style="color:#b7b0a0;max-width:38ch">Formerly Studios by Dave. Dave Richardson — Founder / Lead Developer. “Developer by trade. Musician by birth. Healer by necessity.”</p>
+      <p><a href="tel:+17044738188">(704) 473-8188</a> · <a href="mailto:dave@shelbywebco.com">dave@shelbywebco.com</a><br>Shelby, NC</p>
+      <div class="badges">
+        <img src="/assets/img/CompTIA_A__Digital_Badge.DsI5II12_Zg76yE.webp" alt="CompTIA A+ Certified">
+        <img src="/assets/img/lovelocalbadge.7DyZlSV4_2pE2DH.webp" alt="Love Local badge">
+        <img src="/assets/img/google-stars.webp" alt="5 star Google reviews" style="background:#fff">
+      </div>
+    </div>
+    <nav aria-label="Services"><h3>Services</h3><ul>
+      <li><a href="https://shelbywebco.com/services/">All Services</a></li>
+      <li><a href="https://shelbywebco.com/services/web-design/">Web Design</a></li>
+      <li><a href="https://shelbywebco.com/services/seo/">SEO Services</a></li>
+      <li><a href="https://shelbywebco.com/services/branding/">Logo Design &amp; Branding</a></li>
+      <li><a href="https://shelbywebco.com/services/custom-software-saas/">Custom Software &amp; SaaS</a></li>
+      <li><a href="https://shelbywebco.com/services/website-rescue-report/">Website Rescue Report</a></li>
+    </ul></nav>
+    <nav aria-label="Company"><h3>Company</h3><ul>
+      <li><a href="https://shelbywebco.com/about/">About Us</a></li>
+      <li><a href="https://shelbywebco.com/about/how-we-work/">How We Work</a></li>
+      <li><a href="https://shelbywebco.com/pricing/">Pricing</a></li>
+      <li><a href="https://shelbywebco.com/blog/">Blog</a></li>
+      <li><a href="https://shelbywebco.com/contact/">Contact</a></li>
+      <li><a href="https://shelbywebco.com/free-tools/remodeler-lead-leak-score/">Free Tools</a></li>
+    </ul></nav>
+    <nav aria-label="Service areas"><h3>Service Areas</h3><ul>
+      <li><a href="https://shelbywebco.com/web-design-shelby-nc/">Shelby, NC</a></li>
+      <li><a href="https://shelbywebco.com/web-design-cleveland-county-nc/">Cleveland County</a></li>
+      <li><a href="https://shelbywebco.com/web-design-gastonia-nc/">Gastonia, NC</a></li>
+      <li><a href="https://shelbywebco.com/web-design-forest-city-nc/">Forest City, NC</a></li>
+      <li><a href="https://shelbywebco.com/web-design-boiling-springs-nc/">Boiling Springs</a></li>
+      <li><a href="https://shelbywebco.com/web-design-kings-mountain-nc/">Kings Mountain, NC</a></li>
+    </ul></nav>
+  </div>
+  <div class="wrap colophon">
+    <span>© 2026 Shelby Web Company. All rights reserved.</span>
+    <span>Proudly supporting <a href="https://ourrescue.org/">Operation Underground Railroad</a> — to aid the end of child trafficking</span>
+    <span class="sp"></span>
+    <a href="https://shelbywebco.com/privacy/">Privacy</a><a href="https://shelbywebco.com/terms/">Terms</a><a href="https://shelbywebco.com/accessibility/">Accessibility</a>
+  </div>
+</footer>
+<script is:inline>(function(){
+  var d=new Date();
+  var fmt=d.toLocaleDateString('en-US',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
+  var el=document.getElementById('today'); if(el) el.textContent='Shelby, North Carolina · '+fmt;
+  var btn=document.getElementById('menuBtn'), nav=document.getElementById('mainNav');
+  if(btn&&nav){ btn.addEventListener('click',function(){ var open=nav.classList.toggle('open'); btn.setAttribute('aria-expanded',open?'true':'false'); btn.textContent=open?'Close ✕':'Menu ☰'; }); }
+})();</script>
+</body>
+</html>
