@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Website Rescue &amp; Web Design in Shelby, NC | Shelby Web Co.</title>
+<meta name="description" content="Website rescue, SEO and custom digital tools for local businesses in Shelby & Cleveland County. Full website builds from $597, ongoing SEO from $297/mo. Get a free SEO audit.">
+<meta property="og:title" content="Shelby Web Co. — Website Rescue, SEO & Web Design in Shelby, NC">
+<meta property="og:description" content="We fix the site you have, or build one when a fresh start makes sense. Builds from $597. Free SEO audit for local businesses.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://shelbywebco.com/">
+<meta property="og:image" content="assets/img/Sweb_hero1.j7s5LNTd_1TS73u.webp">
+<link rel="icon" href="assets/img/SWeblogo1.7ugHDSHz_Z112dWQ.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;0,900;1,500;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#fbfaf7; --paper2:#ffffff; --ink:#131b2e; --muted:#5a6172;
+  --rule:#131b2e; --hair:#d8dbe2; --navy:#1e3a8a; --navy-d:#152c69;
+  --blue:#0891b2; --gold:#9b7b2a;
+  --serif:"Playfair Display",Georgia,serif;
+  --body:"Source Serif 4",Georgia,serif;
+  --sans:"Archivo",system-ui,-apple-system,Segoe UI,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+body{margin:0;background-color:var(--paper);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='280'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E");color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:.6rem 1rem;font-family:var(--sans);z-index:99}
+.skip:focus{left:8px;top:8px}
+.wrap{max-width:1320px;margin-inline:auto;padding-inline:clamp(16px,3vw,40px)}
+
+/* ── Top ticker ── */
+.ticker{background:var(--ink);color:#f3efe6;font-family:var(--sans);font-size:12.5px;letter-spacing:.02em}
+.ticker .wrap{display:flex;gap:1.5rem;align-items:center;overflow-x:auto;white-space:nowrap;padding-block:.45rem;scrollbar-width:none}
+.ticker .wrap::-webkit-scrollbar{display:none}
+.ticker b{color:#67e8f9;font-weight:700}
+.ticker a:hover{color:#fff}
+.ticker .sp{flex:1}
+
+/* ── Masthead ── */
+.masthead{border-bottom:3px double var(--rule);text-align:center;padding:1.1rem 0 .4rem}
+.mast-meta{display:flex;justify-content:space-between;align-items:center;font-family:var(--sans);font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);border-bottom:1px solid var(--hair);padding-bottom:.55rem}
+.mast-meta a{font-weight:700;color:var(--ink)}
+.mast-meta .phone{color:var(--navy-d);font-weight:800}
+.wordmark{font-family:var(--serif);font-weight:900;font-size:clamp(2.6rem,7vw,5.2rem);line-height:1;letter-spacing:-.015em;margin:.35rem 0 .1rem}
+.wordmark em{font-style:normal;color:var(--navy)}
+.tagline{font-family:var(--sans);font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);margin:0 0 .7rem}
+.tagline::before,.tagline::after{content:" — "}
+
+/* ── Section nav ── */
+.navbar{position:sticky;top:0;z-index:50;background:var(--paper);border-bottom:1px solid var(--rule)}
+.nav-inner{display:flex;align-items:center;gap:.25rem}
+.nav-inner nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.nav-inner nav::-webkit-scrollbar{display:none}
+.nav-inner nav a{font-family:var(--sans);font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:.8rem .8rem;border-bottom:3px solid transparent;white-space:nowrap}
+.nav-inner nav a:hover{border-bottom-color:var(--navy);text-decoration:none}
+.cta{margin-left:auto;font-family:var(--sans);font-size:13px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;background:var(--ink);color:#fff!important;padding:.55rem 1rem;white-space:nowrap}
+.cta:hover{background:var(--navy-d);text-decoration:none}
+.cta.red{background:var(--navy)} .cta.red:hover{background:var(--navy-d)}
+.menu-btn{display:none;font-family:var(--sans);font-weight:800;font-size:13px;text-transform:uppercase;background:none;border:1px solid var(--ink);padding:.5rem .8rem;cursor:pointer}
+
+/* ── Front page lead ── */
+.lead{display:grid;grid-template-columns:250px 1fr 290px;gap:0;border-bottom:3px double var(--rule)}
+.lead>*{padding:1.4rem 1.4rem 1.6rem}
+.lead>*+*{border-left:1px solid var(--hair)}
+.lead h1{font-family:var(--serif);font-weight:800;font-size:clamp(2.2rem,4.4vw,3.6rem);line-height:1.04;letter-spacing:-.01em;margin:.2rem 0 .7rem}
+.lead h1 .r{color:var(--navy)}
+.deck{font-size:1.12rem;line-height:1.6;color:#2b2721;margin:0 0 1rem}
+.byline{font-family:var(--sans);font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);padding:.45rem 0;margin-bottom:1rem}
+.byline b{color:var(--ink)}
+.actions{display:flex;flex-wrap:wrap;gap:.7rem;margin:.4rem 0 1rem}
+.btn{font-family:var(--sans);font-weight:800;font-size:14px;text-transform:uppercase;letter-spacing:.04em;padding:.8rem 1.3rem;border:2px solid var(--ink);display:inline-block}
+.btn.dark{background:var(--ink);color:#fff}.btn.dark:hover{background:var(--navy-d);border-color:var(--navy-d);text-decoration:none}
+.btn.light{background:transparent;color:var(--ink)}.btn.light:hover{background:var(--ink);color:#fff;text-decoration:none}
+.facts{list-style:none;margin:0;padding:0;font-size:.98rem}
+.facts li{padding:.4rem 0 .4rem 1.4rem;position:relative;border-top:1px dotted var(--hair)}
+.facts li::before{content:"•";position:absolute;left:.2rem;color:var(--navy);font-weight:900}
+.kicker{font-family:var(--sans);font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);margin:0 0 .4rem}
+.kicker.blue{color:var(--blue)}
+.rail h2{font-family:var(--serif);font-size:1.25rem;margin:.1rem 0 .6rem;line-height:1.2}
+.rail ul{list-style:none;margin:0;padding:0}
+.rail li{padding:.55rem 0;border-top:1px solid var(--hair)}
+.rail li:first-of-type{border-top:none}
+.rail .h{font-family:var(--serif);font-weight:700;font-size:1.02rem;line-height:1.25;display:block}
+.rail .h:hover{color:var(--navy-d)}
+.rail small{font-family:var(--sans);color:var(--muted);font-size:11.5px;text-transform:uppercase;letter-spacing:.06em}
+.pricebox{background:var(--ink);color:#f5f1e8;padding:1.2rem;margin:0 0 1rem}
+.pricebox .kicker{color:#67e8f9}
+.pricebox .big{font-family:var(--serif);font-size:2.6rem;font-weight:900;line-height:1}
+.pricebox p{font-size:.95rem;margin:.5rem 0 0;color:#ddd6c7}
+.lead-photo{margin:.8rem 0 0}
+.lead-photo img{width:100%;height:auto;display:block;border:1px solid var(--ink)}
+.lead-photo figcaption{font-family:var(--sans);font-size:12px;color:var(--muted);padding-top:.4rem;line-height:1.45}
+.stars{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--sans);font-size:12.5px;font-weight:700}
+.stars img{width:92px;height:auto}
+
+/* ── Section headers ── */
+.sec{padding:2.2rem 0 2.4rem;border-bottom:1px solid var(--rule)}
+.sec-head{display:flex;align-items:baseline;gap:1rem;border-bottom:3px double var(--rule);padding-bottom:.5rem;margin-bottom:1.4rem}
+.sec-head h2{font-family:var(--serif);font-weight:900;font-size:clamp(1.7rem,3vw,2.4rem);margin:0;line-height:1.05}
+.sec-head .kick{font-family:var(--sans);font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--navy)}
+.sec-head .more{margin-left:auto;font-family:var(--sans);font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;white-space:nowrap}
+.sec-head .more:hover{color:var(--navy-d)}
+
+/* Warning signs */
+.warn-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--hair);background:var(--paper2)}
+.warn{padding:1.3rem 1.4rem;border-top:1px solid var(--hair)}
+.warn:nth-child(-n+3){border-top:none}
+.warn:not(:nth-child(3n+1)){border-left:1px solid var(--hair)}
+.warn .num{font-family:var(--sans);font-size:11px;font-weight:800;letter-spacing:.14em;color:var(--navy);text-transform:uppercase}
+.warn h3{font-family:var(--serif);font-size:1.3rem;line-height:1.2;margin:.35rem 0 .5rem}
+.warn p{margin:0 0 .6rem;font-size:.98rem;color:#322d26}
+.warn .cause{font-family:var(--sans);font-size:12.5px;color:var(--muted);border-top:1px dotted var(--hair);padding-top:.5rem}
+.warn .cause b{color:var(--ink);text-transform:uppercase;font-size:10.5px;letter-spacing:.1em}
+.warn a{font-family:var(--sans);font-size:13px;font-weight:800;color:var(--navy-d)}
+.callout{margin-top:1.4rem;border:2px solid var(--ink);background:var(--paper2);padding:1.3rem 1.5rem;display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+.callout h3{font-family:var(--serif);margin:0;font-size:1.5rem}
+.callout p{margin:.2rem 0 0;color:var(--muted)}
+.callout .btn{margin-left:auto}
+
+/* Services */
+.svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--ink);background:var(--paper2)}
+.svc{padding:1.4rem;border-left:1px solid var(--hair)}
+.svc:first-child{border-left:none}
+.svc.dark{background:var(--ink);color:#f3efe6}
+.svc.dark p{color:#cfc8b8}.svc.dark .svc-foot a{color:#67e8f9}
+.svc h3{font-family:var(--serif);font-size:1.45rem;line-height:1.15;margin:.3rem 0 .6rem}
+.svc p,.svc li{font-size:.96rem}
+.svc ul{margin:.4rem 0 1rem;padding-left:1.1rem}
+.svc li{margin:.25rem 0}
+.svc .svc-foot{font-family:var(--sans);font-size:12.5px;font-weight:800;text-transform:uppercase;letter-spacing:.05em}
+.svc .svc-foot a{color:var(--navy-d)}
+.svc .from{font-family:var(--serif);font-size:1.6rem;font-weight:900}
+.svc small{font-family:var(--sans);color:var(--muted);text-transform:uppercase;letter-spacing:.08em;font-size:10.5px;font-weight:700}
+.svc.dark small{color:#a89f8d}
+
+/* How we work / pricing */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;margin-bottom:1.4rem}
+.step{border-top:4px solid var(--ink);padding-top:1rem}
+.step.mid{border-top-color:var(--navy)}
+.step .n{font-family:var(--sans);font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.step h3{font-family:var(--serif);font-size:1.5rem;margin:.3rem 0 .3rem}
+.step .price{font-family:var(--serif);font-size:2.2rem;font-weight:900;line-height:1}
+.step .price s{font-size:1.1rem;color:var(--muted);font-weight:500}
+.step ul{padding-left:1.15rem;font-size:.97rem}
+.step li{margin:.3rem 0}
+.step li::marker{color:var(--navy)}
+.step a{font-family:var(--sans);font-weight:800;font-size:13px;text-transform:uppercase;color:var(--navy-d)}
+.pricing-note{border:1px solid var(--ink);background:var(--paper2);padding:1.2rem 1.5rem;display:grid;grid-template-columns:auto 1fr auto;gap:1.2rem;align-items:center}
+.pricing-note .amt{font-family:var(--serif);font-weight:900;font-size:2rem;white-space:nowrap}
+.pricing-note p{margin:0;font-size:.98rem}
+
+/* Industries */
+.ind-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0 2rem}
+.ind{border-top:1px solid var(--ink);padding:.7rem 0}
+.ind a{font-family:var(--serif);font-weight:700;font-size:1.08rem}
+.ind a:hover{color:var(--navy-d)}
+.ind p{margin:.15rem 0 0;font-family:var(--sans);font-size:12.5px;color:var(--muted)}
+
+/* Reviews + FAQ */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:2.8rem}
+blockquote.review{margin:0;border-left:4px solid var(--navy);padding:.2rem 0 .2rem 1.3rem}
+blockquote.review p{font-family:var(--serif);font-size:1.45rem;font-style:italic;line-height:1.35;margin:.3rem 0 .8rem}
+.review figcaption{font-family:var(--sans);font-size:12.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.review+.review{margin-top:1.8rem}
+details.faq{border-top:1px solid var(--hair)}
+details.faq:last-child{border-bottom:1px solid var(--hair)}
+details.faq summary{font-family:var(--serif);font-weight:700;font-size:1.08rem;padding:.85rem 0;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";font-family:var(--sans);color:var(--navy);font-weight:800}
+details.faq[open] summary::after{content:"–"}
+details.faq .a{padding:0 0 1rem;font-size:.98rem;color:#322d26;max-width:62ch}
+
+/* Footer */
+footer{background:var(--ink);color:#e8e2d4;margin-top:0}
+.foot-cta{text-align:center;padding:3rem 1rem 2.4rem;border-bottom:1px solid #3a362e}
+.foot-cta h2{font-family:var(--serif);font-size:clamp(1.9rem,4vw,3rem);margin:.2rem 0 .6rem;color:#fff}
+.foot-cta p{color:#b7b0a0;max-width:56ch;margin:0 auto 1.4rem}
+.foot-cta .btn{border-color:#f3efe6;color:#fff}.foot-cta .btn:hover{background:var(--navy);border-color:var(--navy)}
+.foot-cols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:2rem;padding:2.2rem 0}
+.foot-cols h3{font-family:var(--sans);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#67e8f9;margin:0 0 .8rem}
+.foot-cols ul{list-style:none;margin:0;padding:0;font-size:.95rem}
+.foot-cols li{margin:.35rem 0}
+.foot-cols a:hover{color:#fff}
+.foot-brand{font-family:var(--serif);font-size:1.8rem;font-weight:900;color:#fff;margin:0 0 .5rem}
+.colophon{border-top:1px solid #3a362e;padding:1rem 0 1.6rem;display:flex;flex-wrap:wrap;gap:1rem;font-family:var(--sans);font-size:12px;color:#9a937f}
+.colophon .sp{flex:1}
+.badges{display:flex;gap:1rem;align-items:center;margin-top:.8rem}
+.badges img{height:52px;width:auto;background:#fff;padding:4px}
+
+/* Responsive */
+@media (max-width:1080px){
+  .lead{grid-template-columns:1fr 1fr}
+  .lead>*:nth-child(3){grid-column:1/-1;border-left:none;border-top:1px solid var(--hair)}
+  .lead>*:nth-child(2){border-left:1px solid var(--hair)}
+  .svc-grid{grid-template-columns:1fr 1fr}
+  .svc:nth-child(3){border-left:none}.svc{border-top:1px solid var(--hair)}.svc:nth-child(-n+2){border-top:none}
+  .ind-grid{grid-template-columns:1fr 1fr}
+  .foot-cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  .menu-btn{display:block}
+  .nav-inner nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper);flex-direction:column;border-bottom:2px solid var(--ink);overflow:visible}
+  .nav-inner nav.open{display:flex}
+  .nav-inner nav a{padding:.9rem 1.1rem;border-bottom:1px solid var(--hair)}
+  .cta{margin-left:auto}
+  .navbar{position:relative}
+  .wordmark{font-size:2.15rem}
+  .lead{grid-template-columns:1fr}
+  .lead article{order:-1}
+  .lead>*{padding:1.2rem 0}
+  .lead>*+*{border-left:none;border-top:1px solid var(--hair)}
+  .warn-grid{grid-template-columns:1fr}
+  .warn{border-top:1px solid var(--hair)}.warn:first-child{border-top:none}
+  .warn:not(:nth-child(3n+1)){border-left:none}
+  .svc-grid,.steps,.two,.ind-grid{grid-template-columns:1fr}
+  .svc{border-left:none;border-top:1px solid var(--hair)}.svc:first-child{border-top:none}
+  .pricing-note{grid-template-columns:1fr}
+  .callout .btn{margin-left:0}
+  .mast-meta .hide-s{display:none}
+  .foot-cols{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<div class="ticker" aria-label="Current offers">
+  <div class="wrap">
+    <span>✦ <b>Free Logo Design</b> with any Growth Plan</span>
+    <span>✦ <b>Free SEO Audit</b> for local businesses</span>
+    <span>✦ <b>90-Day SEO Guarantee</b> — we keep working free until it hits</span>
+    <span class="sp"></span>
+    <a href="tel:+17044738188">(704) 473-8188</a>
+    <a href="mailto:dave@shelbywebco.com">dave@shelbywebco.com</a>
+  </div>
+</div>
+
+<header class="masthead wrap">
+  <div class="mast-meta">
+    <span id="today">Shelby, North Carolina</span>
+    <span class="hide-s">Formerly Studios by Dave · Est. Shelby, NC</span>
+    <span><a class="phone" href="tel:+17044738188">Call or text (704) 473-8188</a> · <span class="hide-s">24/7</span></span>
+  </div>
+  <p class="wordmark">The Shelby <em>Web Co.</em></p>
+  <p class="tagline">Website Rescue · SEO · Custom Digital Tools</p>
+</header>
+
+<div class="navbar">
+  <div class="wrap nav-inner">
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">Menu ☰</button>
+    <nav id="mainNav" aria-label="Sections">
+      <a href="#front">Front Page</a>
+      <a href="#warning">Warning Signs</a>
+      <a href="https://shelbywebco.com/services/">Services</a>
+      <a href="#how">How We Work</a>
+      <a href="https://shelbywebco.com/pricing/">Pricing</a>
+      <a href="#industries">Industries</a>
+      <a href="https://shelbywebco.com/about/">About</a>
+      <a href="https://shelbywebco.com/blog/">Blog</a>
+      <a href="https://shelbywebco.com/contact/">Contact</a>
+    </nav>
+    <a class="cta red" href="https://shelbywebco.com/promotions/free-seo-audit/">Free SEO Audit</a>
+  </div>
+</div>
+
+<main id="main" class="wrap">
+
+  <!-- FRONT PAGE / LEAD STORY -->
+  <section class="lead" id="front" aria-labelledby="lead-h">
+    <aside class="rail" aria-label="Warning signs summary">
+      <p class="kicker">The Warning Signs</p>
+      <h2>Your website may need rescue if…</h2>
+      <ul>
+        <li><a class="h" href="#warning">It's not showing up on Google</a><small>Visibility</small></li>
+        <li><a class="h" href="#warning">No calls, forms, or leads</a><small>Conversion</small></li>
+        <li><a class="h" href="#warning">It looks “AI-built” or generic</a><small>Credibility</small></li>
+        <li><a class="h" href="#warning">Untouched for months or years</a><small>Website Setup</small></li>
+        <li><a class="h" href="#warning">You built it — it never launched</a><small>Visibility</small></li>
+        <li><a class="h" href="#warning">It fails on a phone</a><small>Credibility</small></li>
+      </ul>
+      <p style="font-family:var(--sans);font-size:13px;margin-top:1rem"><a href="https://shelbywebco.com/website-rescue-checklist/" style="font-weight:800;color:var(--navy-d)">→ The 5-Minute Website Audit Checklist</a><br><span style="color:var(--muted)">15 things to check · no email required</span></p>
+    </aside>
+
+    <article>
+      <p class="kicker">Shelby, NC — Remodeling &amp; Contractor Websites</p>
+      <h1 id="lead-h">Website Rescue, SEO, and <span class="r">Custom Digital Tools</span></h1>
+      <div class="byline">By <b>Dave Richardson</b>, Founder / Lead Developer · Shelby &amp; Cleveland County · CompTIA A+ Certified</div>
+      <p class="deck">We fully analyze, repair and build custom tailored solutions for your business. We fix the site you have, or build one when a fresh start makes sense.</p>
+      <p>Full website builds starting at just <strong>$597</strong>, with optional ongoing SEO starting at <strong>$297/mo</strong> — and a 90-day SEO guarantee: we keep working free until it hits. Most website problems are invisible to the owner. You don't see them — your customers, and Google, do.</p>
+      <div class="actions">
+        <a class="btn dark" href="https://shelbywebco.com/promotions/free-seo-audit/">Get My Free Audit</a>
+        <a class="btn light" href="#how">See How We Work</a>
+      </div>
+      <ul class="facts">
+        <li>Websites repaired, rescued, and rebuilt — only when a rebuild is truly needed</li>
+        <li>Local SEO for Shelby &amp; Cleveland County</li>
+        <li>Free SEO audit, so you know exactly what's wrong before you spend anything</li>
+      </ul>
+      <figure class="lead-photo">
+        <img src="assets/img/Website-rescue-image-1.BEAEp7pK_Zuoryl.webp" alt="A website in need of rescue being diagnosed and repaired" width="900" height="560">
+      </figure>
+    </article>
+
+    <aside aria-label="Offer and reviews">
+      <div class="pricebox">
+        <p class="kicker">Free SEO Audit</p>
+        <div class="big">$0</div>
+        <p>Includes a website health check: is Google finding you, titles &amp; meta review, indexing spot-check, and 2–3 actions for today.</p>
+      </div>
+      <div class="rail">
+        <ul>
+          <li>
+            <span class="stars"><img src="assets/img/google-stars.webp" alt="5 star Google reviews"> 5.0 on Google</span>
+            <span style="display:block;font-style:italic;margin-top:.3rem">“Very professional. And very knowledgeable about what can’t be done. Highly recommend David.”</span>
+            <small>— Roger P., Google Review</small>
+          </li>
+          <li>
+            <span style="display:block;font-style:italic">“Hey Dave — just reaching out to give you a big thanks for that concept site you built for us. It really looks great!”</span>
+            <small>— Willie G., Google Review</small>
+          </li>
+        </ul>
+      </div>
+      <p style="margin-top:1rem"><a class="btn dark" style="display:block;text-align:center" href="https://shelbywebco.com/promotions/free-seo-audit/">Start a Project</a></p>
+      <p style="font-family:var(--sans);font-size:12.5px;color:var(--muted);text-align:center;margin:.6rem 0 0">Email 24/7 · <a href="mailto:dave@shelbywebco.com">dave@shelbywebco.com</a></p>
+    </aside>
+  </section>
+
+  <!-- WARNING SIGNS -->
+  <section class="sec" id="warning" aria-labelledby="warn-h">
+    <div class="sec-head">
+      <div><div class="kick">Investigations</div><h2 id="warn-h">The Warning Signs Your Website May Need Rescue</h2></div>
+      <a class="more" href="https://shelbywebco.com/website-rescue-checklist/">Run the checklist →</a>
+    </div>
+    <div class="warn-grid">
+      <article class="warn"><div class="num">01 · Visibility</div><h3>Not showing up on Google</h3><p>Search your business name. Nothing shows — or only the homepage, never your services.</p><p class="cause"><b>Cause</b><br>Indexing, technical SEO, or no sitemap.</p><a href="https://shelbywebco.com/services/seo/">Visibility Fixes →</a></article>
+      <article class="warn"><div class="num">02 · Conversion</div><h3>No calls, forms, or leads</h3><p>The site looks fine to you. The phone stays quiet and nobody fills out the form.</p><p class="cause"><b>Cause</b><br>Weak calls-to-action, no trust signals, confusing flow.</p><a href="https://shelbywebco.com/services/conversion/">Conversion Fixes →</a></article>
+      <article class="warn"><div class="num">03 · Credibility</div><h3>Looks “AI-built” or generic</h3><p>Cookie-cutter layout, robotic copy, stock everything. Customers notice — and so does Google.</p><p class="cause"><b>Cause</b><br>AI pages published without review or strategy.</p><a href="https://shelbywebco.com/services/ai-cleanup/">Credibility Fixes →</a></article>
+      <article class="warn"><div class="num">04 · Website Setup</div><h3>Untouched for months or years</h3><p>Broken links, stale info, slow loads, features that stopped working.</p><p class="cause"><b>Cause</b><br>No ongoing care or monitoring.</p><a href="https://shelbywebco.com/services/">Website Setup →</a></article>
+      <article class="warn"><div class="num">05 · Visibility</div><h3>You built it — it never launched</h3><p>It went live, but never got indexed, never ranked, never produced business.</p><p class="cause"><b>Cause</b><br>No SEO foundation at launch.</p><a href="https://shelbywebco.com/services/seo/">Visibility Fixes →</a></article>
+      <article class="warn"><div class="num">06 · Credibility</div><h3>Fails on a phone</h3><p>Tiny buttons, cramped text, pages that crawl. Half your customers leave.</p><p class="cause"><b>Cause</b><br>Layout never tested on real devices.</p><a href="https://shelbywebco.com/services/ai-cleanup/">Credibility Fixes →</a></article>
+    </div>
+    <div class="callout">
+      <div><h3>Sound familiar?</h3><p>You don't need a new website — you need a rescue. Key audit results can be priceless information your business needs to know.</p></div>
+      <a class="btn dark" href="https://shelbywebco.com/promotions/free-seo-audit/">Get My Free SEO Audit →</a>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="sec" id="services" aria-labelledby="svc-h">
+    <div class="sec-head">
+      <div><div class="kick">Services</div><h2 id="svc-h">Four Ways We Make Your Website Work</h2></div>
+      <a class="more" href="https://shelbywebco.com/services/">All services →</a>
+    </div>
+    <div class="svc-grid">
+      <article class="svc dark">
+        <small>Visibility</small><h3>Google Visibility Fixes</h3>
+        <ul><li>Indexing &amp; crawlability repairs</li><li>Technical SEO + page speed</li><li>Local SEO foundation (GBP, citations)</li></ul>
+        <p class="svc-foot"><a href="https://shelbywebco.com/services/seo/">Learn About Visibility Fixes →</a></p>
+      </article>
+      <article class="svc">
+        <small>Credibility</small><h3>AI Cleanup &amp; Credibility Fixes</h3>
+        <ul><li>Strip generic AI styling</li><li>Rewrite robotic copy into human copy</li><li>Make the site look custom &amp; trustworthy</li></ul>
+        <p class="svc-foot"><a href="https://shelbywebco.com/services/ai-cleanup/">Learn About Credibility Fixes →</a></p>
+      </article>
+      <article class="svc">
+        <small>Conversion · Hired</small><h3>Conversion Fixes</h3>
+        <ul><li>Clearer CTAs and forms that get filled</li><li>Service pages built around real searches</li><li>Trust signals + phone/contact optimization</li></ul>
+        <p class="svc-foot"><a href="https://shelbywebco.com/services/conversion/">Learn About Conversion Fixes →</a></p>
+      </article>
+      <article class="svc">
+        <small>Found + Trusted + Hired</small><h3>Website Setup</h3>
+        <p><span class="from">$597</span> setup — rescue or new build, any level.</p>
+        <p>Scoped by your audit, then a monthly plan from <strong>$297/month</strong>.</p>
+        <p class="svc-foot"><a href="https://shelbywebco.com/pricing/">Learn About Website Setup →</a></p>
+      </article>
+    </div>
+    <p style="margin-top:1rem;font-size:.97rem">Planning a new website instead? Builds start at $597 + $297/mo — <a href="https://shelbywebco.com/pricing/" style="font-weight:700;color:var(--navy-d)">see website build packages</a>. Also need a logo, branding, or custom software? <a href="https://shelbywebco.com/services/" style="font-weight:700;color:var(--navy-d)">See our full service list →</a></p>
+  </section>
+
+  <!-- HOW WE WORK -->
+  <section class="sec" id="how" aria-labelledby="how-h">
+    <div class="sec-head">
+      <div><div class="kick">How We Work</div><h2 id="how-h">Know What's Wrong. Fix It Right.</h2></div>
+      <a class="more" href="https://shelbywebco.com/about/how-we-work/">Our process →</a>
+    </div>
+    <p style="max-width:70ch;margin:-.4rem 0 1.6rem">Start free. Go deeper when you're ready. We only sell fixes you actually need — pay only for the step you need, on a new site or an existing-site rescue.</p>
+    <div class="steps">
+      <article class="step">
+        <div class="n">Step 1 — Free</div><h3>Free SEO Audit</h3>
+        <div class="price">$0</div>
+        <ul><li>Is Google finding you?</li><li>Titles &amp; meta review</li><li>Indexing spot-check</li><li>2–3 actions for today</li></ul>
+        <p style="color:var(--muted);font-size:.92rem">A diagnostic, not consulting. Free checks the homepage.</p>
+        <a href="https://shelbywebco.com/promotions/free-seo-audit/">Get My Free Audit →</a>
+      </article>
+      <article class="step mid">
+        <div class="n">Step 2 — Paid</div><h3>The Website Rescue Report</h3>
+        <div class="price">$197</div>
+        <ul><li>Full indexing + Search Console</li><li>Sitemap &amp; robots review</li><li>Code-level technical SEO</li><li>Trust &amp; conversion blockers</li><li>Prioritized fix plan + scorecards</li></ul>
+        <p style="color:var(--muted);font-size:.92rem">Every page, every issue, ranked by priority.</p>
+        <a href="https://shelbywebco.com/services/website-rescue-report/">Get the Rescue Report →</a>
+      </article>
+      <article class="step">
+        <div class="n">Step 3 — Implement</div><h3>Fixes &amp; Rebuilds</h3>
+        <div class="price"><s>$197 →</s> $597</div>
+        <ul><li>Visibility &amp; technical SEO</li><li>AI cleanup &amp; credibility</li><li>Conversion improvements</li><li>Rebuilds when needed</li><li>Ongoing care (optional)</li></ul>
+        <p style="color:var(--muted);font-size:.92rem">Month-to-month. Cancel anytime.</p>
+        <a href="https://shelbywebco.com/promotions/free-seo-audit/">Start With a Free Audit →</a>
+      </article>
+    </div>
+    <div class="pricing-note">
+      <div class="amt">Then $297<span style="font-size:1rem">/month</span></div>
+      <p>For ongoing SEO: your Google Business Profile, service and city pages, fresh content each month, and tracking of traffic, rankings, and calls. Hosting, backups, and small edits are included. Month-to-month — cancel with 30 days' written notice.</p>
+      <a class="btn dark" href="https://shelbywebco.com/pricing/">See Pricing</a>
+    </div>
+  </section>
+
+  <!-- INDUSTRIES -->
+  <section class="sec" id="industries" aria-labelledby="ind-h">
+    <div class="sec-head">
+      <div><div class="kick">Who We Serve</div><h2 id="ind-h">We Rescue Websites for Local Businesses Like Yours</h2></div>
+    </div>
+    <p style="max-width:70ch;margin:-.4rem 0 1.4rem">From trucking to tree services, we help Cleveland County businesses get found, look credible, and turn their site into calls and customers. Not every website needs to be replaced — some just need to be fixed the right way. You own the website, domain, and Google profile.</p>
+    <div class="ind-grid">
+      <div class="ind"><a href="https://shelbywebco.com/web-design-for-home-remodelers-shelby-nc/">Home Remodelers</a><p>Local home remodeling businesses built to scale.</p></div>
+      <div class="ind"><a href="https://shelbywebco.com/web-design-for-trucking-companies-shelby-nc/">Expedited Trucking</a><p>Dispatch systems for hauling and logistics companies.</p></div>
+      <div class="ind"><a href="https://shelbywebco.com/web-design-for-construction-shelby-nc/">Concrete / Construction</a><p>Local concrete and construction businesses built to scale.</p></div>
+      <div class="ind"><a href="https://shelbywebco.com/web-design-for-roofers-shelby-nc/">Roofers &amp; External Trades</a><p>Lead generation systems that convert homeowners.</p></div>
+      <div class="ind"><a href="https://shelbywebco.com/web-design-for-landscapers-shelby-nc/">Landscaping Companies</a><p>Local landscaping businesses built to scale.</p></div>
+      <div class="ind"><a href="https://shelbywebco.com/web-design-for-roofers-shelby-nc/">Solar Panel Installers</a><p>ROI calculators and educational content.</p></div>
+      <div class="ind"><a href="https://shelbywebco.com/web-design-for-tree-specialists-shelby-nc/">Tree Specialists</a><p>Local tree service businesses built to scale.</p></div>
+      <div class="ind"><a href="https://shelbywebco.com/services/web-design/">Plumbers</a><p>Emergency dispatch and testimonial systems.</p></div>
+    </div>
+    <p style="font-family:var(--sans);font-size:13px;margin-top:1.2rem;color:var(--muted)">Certified (CompTIA A+) · 5.0 on Google · Local to Shelby &amp; Cleveland County · Month-to-month, no lock-in</p>
+  </section>
+
+  <!-- REVIEWS + FAQ -->
+  <section class="sec" aria-labelledby="rev-h" style="border-bottom:none">
+    <div class="sec-head">
+      <div><div class="kick">Letters to the Editor</div><h2 id="rev-h">What Clients Say &amp; Questions Answered</h2></div>
+    </div>
+    <div class="two">
+      <div>
+        <figure class="review" style="margin:0">
+          <p>“Very professional. And very knowledgeable about what can and can't be done. Highly recommend David.”</p>
+          <figcaption>Roger P. — Google Review ★★★★★</figcaption>
+        </figure>
+        <figure class="review">
+          <p>“Hey Dave just reaching out here to give you a big thanks for that concept site you built for us. It really looks great!”</p>
+          <figcaption>Willie G. — Google Review ★★★★★</figcaption>
+        </figure>
+        <div class="callout" style="margin-top:1.8rem">
+          <div><h3 style="font-size:1.25rem">Not ready to request an audit?</h3><p>Do it yourself first — the 5-Minute Website Audit Checklist.</p></div>
+          <a class="btn light" href="https://shelbywebco.com/website-rescue-checklist/">See the Checklist</a>
+        </div>
+      </div>
+      <div>
+        <details class="faq"><summary>How do I know if my website has a problem?</summary><div class="a">Start with our free SEO audit. It checks whether your homepage is visible on Google, reviews your titles and meta descriptions, spot-checks indexing, and flags obvious local SEO issues — with 2–3 quick recommendations you can act on right away.</div></details>
+        <details class="faq"><summary>Can AI-built websites be fixed, or do I need a new one?</summary><div class="a">It depends on the foundation. Many AI-generated sites have fixable problems — missing indexing setup, generic copy, weak structure. We diagnose first, then tell you honestly whether a rescue or a rebuild is the better investment.</div></details>
+        <details class="faq"><summary>My website isn't showing up on Google at all. What does that usually mean?</summary><div class="a">Usually one of three things: the site isn't being indexed, basic technical SEO is missing, or the content doesn't match what local customers actually search for. The free audit identifies which applies to you.</div></details>
+        <details class="faq"><summary>Do you offer ongoing support after the fixes?</summary><div class="a">Yes. Website care and ongoing local SEO plans are month-to-month with no minimum term. Cancel any time with 30 days' written notice; future work and billing stop.</div></details>
+        <details class="faq"><summary>Who owns my site and Google profile if I leave an agency?</summary><div class="a">You do. Your domain, content, and Google Business Profile stay in your name. Website files and design are handed over on request. We're non-exclusive and month-to-month — no lock-in.</div></details>
+        <p style="margin-top:1rem"><a href="https://shelbywebco.com/contact/" style="font-family:var(--sans);font-weight:800;font-size:13px;text-transform:uppercase;color:var(--navy-d)">Read all FAQs →</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="foot-cta wrap">
+    <p class="kicker" style="color:#67e8f9">Ready to Get Started?</p>
+    <h2>Website not working? We rescue it.</h2>
+    <p>Get your business found, trusted, and hired. Your success is our success — no exclusivity, just great results.</p>
+    <a class="btn" href="https://shelbywebco.com/promotions/free-seo-audit/">Get My Free SEO Audit</a>
+  </div>
+  <div class="wrap foot-cols">
+    <div>
+      <p class="foot-brand">The Shelby Web Co.</p>
+      <p style="color:#b7b0a0;max-width:38ch">Formerly Studios by Dave. Dave Richardson — Founder / Lead Developer. “Developer by trade. Musician by birth. Healer by necessity.”</p>
+      <p><a href="tel:+17044738188">(704) 473-8188</a> · <a href="mailto:dave@shelbywebco.com">dave@shelbywebco.com</a><br>Shelby, NC</p>
+      <div class="badges">
+        <img src="assets/img/CompTIA_A__Digital_Badge.DsI5II12_Zg76yE.webp" alt="CompTIA A+ Certified">
+        <img src="assets/img/lovelocalbadge.7DyZlSV4_2pE2DH.webp" alt="Love Local badge">
+        <img src="assets/img/google-stars.webp" alt="5 star Google reviews" style="background:#fff">
+      </div>
+    </div>
+    <nav aria-label="Services"><h3>Services</h3><ul>
+      <li><a href="https://shelbywebco.com/services/">All Services</a></li>
+      <li><a href="https://shelbywebco.com/services/web-design/">Web Design</a></li>
+      <li><a href="https://shelbywebco.com/services/seo/">SEO Services</a></li>
+      <li><a href="https://shelbywebco.com/services/branding/">Logo Design &amp; Branding</a></li>
+      <li><a href="https://shelbywebco.com/services/custom-software-saas/">Custom Software &amp; SaaS</a></li>
+      <li><a href="https://shelbywebco.com/services/website-rescue-report/">Website Rescue Report</a></li>
+    </ul></nav>
+    <nav aria-label="Company"><h3>Company</h3><ul>
+      <li><a href="https://shelbywebco.com/about/">About Us</a></li>
+      <li><a href="https://shelbywebco.com/about/how-we-work/">How We Work</a></li>
+      <li><a href="https://shelbywebco.com/pricing/">Pricing</a></li>
+      <li><a href="https://shelbywebco.com/blog/">Blog</a></li>
+      <li><a href="https://shelbywebco.com/contact/">Contact</a></li>
+      <li><a href="https://shelbywebco.com/free-tools/remodeler-lead-leak-score/">Free Tools</a></li>
+    </ul></nav>
+    <nav aria-label="Service areas"><h3>Service Areas</h3><ul>
+      <li><a href="https://shelbywebco.com/web-design-shelby-nc/">Shelby, NC</a></li>
+      <li><a href="https://shelbywebco.com/web-design-cleveland-county-nc/">Cleveland County</a></li>
+      <li><a href="https://shelbywebco.com/web-design-gastonia-nc/">Gastonia, NC</a></li>
+      <li><a href="https://shelbywebco.com/web-design-forest-city-nc/">Forest City, NC</a></li>
+      <li><a href="https://shelbywebco.com/web-design-boiling-springs-nc/">Boiling Springs</a></li>
+      <li><a href="https://shelbywebco.com/web-design-kings-mountain-nc/">Kings Mountain, NC</a></li>
+    </ul></nav>
+  </div>
+  <div class="wrap colophon">
+    <span>© 2026 Shelby Web Company. All rights reserved.</span>
+    <span>Proudly supporting <a href="https://ourrescue.org/">Operation Underground Railroad</a> — to aid the end of child trafficking</span>
+    <span class="sp"></span>
+    <a href="https://shelbywebco.com/privacy/">Privacy</a><a href="https://shelbywebco.com/terms/">Terms</a><a href="https://shelbywebco.com/accessibility/">Accessibility</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var d=new Date();
+  var fmt=d.toLocaleDateString('en-US',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
+  var el=document.getElementById('today'); if(el) el.textContent='Shelby, North Carolina · '+fmt;
+  var btn=document.getElementById('menuBtn'), nav=document.getElementById('mainNav');
+  if(btn&&nav){ btn.addEventListener('click',function(){ var open=nav.classList.toggle('open'); btn.setAttribute('aria-expanded',open?'true':'false'); btn.textContent=open?'Close ✕':'Menu ☰'; }); }
+})();
+</script>
+</body>
+</html>
